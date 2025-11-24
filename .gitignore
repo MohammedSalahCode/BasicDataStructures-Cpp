@@ -1,0 +1,38 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.vcxproj.user
+*.ncb
+*.opensdf
+*.sdf
+*.ipch
+*.iobj
+*.idb
+*.pch
+*.pdb
+*.obj
+*.exe
+*.log
+*.tlog
+*.lastbuildstate
+*.cache
+
+# Build directories
+Debug/
+Release/
+x64/
+x86/
+
+# Others
+*.filters
+*.tmp
+*.bak
+*.old
+*.orig
+
+# Mac/Linux
+*.DS_Store
+
+# Ignore the '0' folder if it contains temporary files
+0/
